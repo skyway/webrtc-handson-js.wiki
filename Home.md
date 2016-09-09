@@ -1,8 +1,8 @@
-### リポジトリURL : https://github.com/alanmshelly/camphor-webrtc-handson
+### リポジトリURL : https://github.com/skyway/webrtc-handson-js
 
 ### ハンズオン資料 : https://goo.gl/1QutLR
 
-### ハンズオンデモ：https://alanmshelly.github.io/camphor-webrtc-handson/
+### ハンズオンデモ：https://skyway.github.io/webrtc-handson-js/
 
 ----
 
