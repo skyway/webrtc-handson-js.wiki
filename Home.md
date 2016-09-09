@@ -1,5 +1,3 @@
-### リポジトリURL : https://github.com/skyway/webrtc-handson-js
-
 ### ハンズオン資料 : https://goo.gl/1QutLR
 
 ### ハンズオンデモ：https://skyway.github.io/webrtc-handson-js/
@@ -38,13 +36,13 @@ SkyWayのダッシュボードから払い出して下さい
 ### ソースコードをcloneまたはダウンロード
 
 #### gitが入ってたらgit cloneでダウンロード
-git clone https://github.com/alanmshelly/camphor-webrtc-handson.git
+git clone https://github.com/skyway/webrtc-handson-js.git
  * handsonブランチ：ハンズオン用のコード（こちらで作業して下さい）
  * gh-pagesブランチ：動くコード（参考までに） 
 
 #### ソースコードのzipをダウンロード
 
-https://github.com/alanmshelly/camphor-webrtc-handson/archive/handson.zip
+https://github.com/skyway/webrtc-handson-js/archive/handson.zip
 
 ### SkyWay開発ドキュメント（参考）
 
