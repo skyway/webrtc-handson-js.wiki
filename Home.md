@@ -1,6 +1,6 @@
 ### ハンズオン資料 : https://goo.gl/1QutLR
 
-### ハンズオンデモ：https://skyway.github.io/webrtc-handson-js/
+### ハンズオンデモ：https://alanmshelly.github.io/camphor-webrtc-handson/
 
 ----
 
