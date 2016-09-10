@@ -4,6 +4,7 @@
 
 ----
 
+
 ### ローカルサーバを立てる(ポート番号は自由)
 
 #### python 2.X
@@ -16,9 +17,15 @@
  - `php -S localhost:8080`
  - php 5.4以上、自分のIPアドレスを指定
 
+#### apache
+ - `sudo apachectl start`
+
 #### Windows
+
 Mongoose サーバ（[ダウンロード](https://cesanta.com/cgi-bin/api.cgi?act=dl&id=HHIEHJBHSK8H56TT&os=win)）
  * ソースコードが入っているフォルダーに入れて実行
+
+またはWindows付属のIISを使う
 
 ### SkyWayの開発者登録
 
